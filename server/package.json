@@ -1,0 +1,20 @@
+{
+  "name": "ronda-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API de la tienda Ronda: productos, órdenes y Mercado Pago Checkout Pro (Express + MongoDB).",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mercadopago": "^2.0.15",
+    "mongoose": "^8.5.1"
+  }
+}

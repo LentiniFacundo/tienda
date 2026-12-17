@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background-image: radial-gradient(rgba(29,42,34,.05) 1px, transparent 1px); background-size: 18px 18px; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition active:scale-[.98] disabled:opacity-40 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-yerba text-cream hover:bg-yerba-dark; }
+  .btn-terra { @apply btn bg-terra text-cream hover:bg-terra-light; }
+  .btn-ghost { @apply btn border border-ink/20 hover:border-ink; }
+  .input { @apply w-full rounded-xl border border-ink/15 bg-cream px-4 py-3 outline-none transition placeholder:text-ink/35 focus:border-yerba focus:ring-2 focus:ring-yerba/15; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wider text-ink/60; }
+  .card { @apply rounded-3xl border border-ink/10 bg-cream; }
+  .pill { @apply rounded-full border px-4 py-2 text-sm font-medium transition whitespace-nowrap; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
